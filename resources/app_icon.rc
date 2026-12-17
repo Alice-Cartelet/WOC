@@ -1,0 +1,38 @@
+#pragma code_page(65001)
+#include <windows.h>
+#include "version.h"
+
+IDI_ICON1 ICON DISCARDABLE "app_icon.ico"
+
+VS_VERSION_INFO VERSIONINFO
+    FILEVERSION APP_VERSION_NUM
+    PRODUCTVERSION APP_VERSION_NUM
+    FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+    FILEFLAGS 0x1L
+#else
+    FILEFLAGS 0x0L
+#endif
+    FILEOS 0x40004L
+    FILETYPE 0x1L
+    FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404B0"
+        BEGIN
+            VALUE "CompanyName",      "AliceCartelet"
+            VALUE "FileDescription",  "WOC基因表达批量查询工具-By Alicecartelet"
+            VALUE "FileVersion",      APP_VERSION
+            VALUE "InternalName",     "WheatOmicsTool"
+            VALUE "LegalCopyright",   "Copyright (C) 2026 AliceCartelet"
+            VALUE "OriginalFilename", "WheatOmicsTool.exe"
+            VALUE "ProductName",      "WOC基因表达批量查询工具"
+            VALUE "ProductVersion",   APP_VERSION
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0804, 1200
+    END
+END
